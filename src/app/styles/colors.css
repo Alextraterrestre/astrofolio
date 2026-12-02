@@ -1,7 +1,20 @@
 :root {
-  --white: #fff;
+  --pureWhite: #fff;
   --black: #000;
-  --smoke: #f5f5f5;
+  --white: #f5f5f5;
   --primary: #0073ff;
+  --darkBlue: #061D39;
+  --lightBlue: #4DA3FF;
   --secondary: #ff8c00;
+  --darkOrange: #382106;
+  --lightOrange: #FFAF4D;
+  --green: #00B86B;
+  --darkGreen: #06381B;
+  --lightGreen: #5CE0A6;
+  --warning: #FF3B30;
+  --yellow: #FFC800;
+  --darkYellow: #382D06;
+  --pink: #E0249A;
+  --lightPink: #FF7EB6;
+  --purpule: #7A4BFF;
 }
