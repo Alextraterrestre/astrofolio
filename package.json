@@ -10,6 +10,7 @@
   },
   "dependencies": {
     "@base-ui/react": "^1.9.0",
+    "@iconify-react/material-symbols": "^1.0.32",
     "next": "16.4.6",
     "react": "19.3.0",
     "react-dom": "19.3.0",
@@ -20,9 +21,9 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "babel-plugin-react-compiler": "1.0.0",
-    "eslint": "^10.15.0",
+    "eslint": "^9.39.5",
     "eslint-config-next": "16.4.6",
     "typescript": "^5"
   },
-  "packageManager": "pnpm@10.19.0"
+  "packageManager": "pnpm@12.26.0"
 }
