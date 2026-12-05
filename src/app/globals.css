@@ -1,3 +1,5 @@
+@import "./styles/index.css";
+
 :root {
   --background: #ffffff;
   --foreground: #171717;
@@ -49,21 +51,21 @@ a {
 }
 
 /* Breakpoint Desktop */
-@media screen and (max-width > 1440) {
+@media screen and (max-width : 1440px) {
   body {
     padding: 64px;
   }
 }
 
 /* Breakpoint tablet */
-@media screen and (max-width > 1280) {
+@media screen and (max-width : 1280px) {
   body {
     padding: 32px;
   }
 }
 
 /* Breakpoint mobile */
-@media screen and (max-width > 768) {
+@media screen and (max-width : 768px) {
   body {
     padding: 16px;
   }
