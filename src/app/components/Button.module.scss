@@ -1,0 +1,20 @@
+@import '../globals.css';
+
+.button {
+    padding: var(--spacing-1) var(--spacing-4);
+    font-size: var(--spacing-6);
+    font-family: sans-serif;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.button.blue {
+    background-color: var(--darkBlue);
+    border: var(--lightBlue) 1px solid;
+    color: var(--lightBlue);
+}
+.button.orange {
+    background-color: var(--darkOrange);
+    border: var(--lightOrange) 1px solid;
+    color: var(--lightOrange);
+}

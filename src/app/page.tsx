@@ -1,6 +1,5 @@
 import Image from "next/image";
 import styles from "./page.module.css";
-import ContactIcon from "./icons/ContactIcon";
 import Button from "./components/Button";
 
 export default function Home() {
@@ -20,10 +19,8 @@ export default function Home() {
             To get started, edit the{" "}
             <code className={styles.code}>page.tsx</code> file.
           </h1>
-          <h2>contactez-moi
-            <ContactIcon />
-          </h2>
-          <Button content="Contactez-moi" icon="ContactIcon" />
+          <Button variant="blue">Click me!!!!</Button>
+          <Button variant="orange">Don't click</Button>
           <p>
             Looking for a starting point or more instructions? Head over to{" "}
             <a
